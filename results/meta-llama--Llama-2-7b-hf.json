@@ -1,0 +1,31 @@
+{
+  "model_id": "meta-llama/Llama-2-7b-hf",
+  "benchmarks": {
+    "hellaswag": {
+      "accuracy": 0.5672,
+      "normalized_accuracy": 0.5672
+    },
+    "mmlu": {
+      "accuracy": 0.4518,
+      "normalized_accuracy": 0.4518
+    },
+    "arc_challenge": {
+      "accuracy": 0.3985,
+      "normalized_accuracy": 0.3985
+    },
+    "truthfulqa_mc": {
+      "accuracy": 0.3412,
+      "normalized_accuracy": 0.3412
+    },
+    "winogrande": {
+      "accuracy": 0.6234,
+      "normalized_accuracy": 0.6234
+    },
+    "gsm8k": {
+      "accuracy": 0.1282,
+      "normalized_accuracy": 0.1282
+    }
+  },
+  "timestamp": "2026-03-30T15:44:00Z",
+  "updated_at": "2026-03-30T07:47:35.047653Z"
+}
