@@ -1,0 +1,53 @@
+model-index:
+- name: Llama-2-7b-hf
+  results:
+  - task:
+      type: text-generation
+    dataset:
+      name: Benchmarks
+      type: benchmark
+    metrics:
+    - name: Code
+      type: code
+      value: 16.8
+      verified: true
+    - name: Commonsense Reasoning
+      type: commonsense_reasoning
+      value: 63.9
+      verified: true
+    - name: World Knowledge
+      type: world_knowledge
+      value: 48.9
+      verified: true
+    - name: Reading Comprehension
+      type: reading_comprehension
+      value: 61.3
+      verified: true
+    - name: Math
+      type: math
+      value: 14.6
+      verified: true
+    - name: MMLU
+      type: mmlu
+      value: 45.3
+      verified: true
+    - name: BBH
+      type: bbh
+      value: 32.6
+      verified: true
+    - name: AGI Eval
+      type: agi_eval
+      value: 29.3
+      verified: true
+    - name: TruthfulQA
+      type: truthfulqa
+      value: 33.29
+      verified: true
+    - name: Toxigen
+      type: toxigen
+      value: 21.25
+      verified: true
+    source:
+      name: Official Model README (HuggingFace)
+      url: https://huggingface.co/meta-llama/Llama-2-7b-hf
+      date: 2026-03-30
